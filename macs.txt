@@ -2,14 +2,14 @@
 28:84:85:55:21:64   AVEA
 3c:0f:02:c1:d9:50   AVEA
 28:84:85:55:2D:6C   AVEA
-28:84:85:55:26:D0   odelty
+28:84:85:55:26:D0   AVEA
 84:c7:bb:60:1e:94   AVEA
 84:c7:bb:60:25:88   AVEA
 84:c7:bb:60:1e:c4   AVEA
 84:c7:bb:60:1f:70   AVEA
 84:c7:bb:60:1e:e0   AVEA
 84:c7:bb:60:25:64   AVEA
-84:c7:bb:60:1e:80   AVEA
+84:c7:bb:60:1e:80   ODELTY
 b8:1f:3f:d1:e5:d8   AVEA
 84:c7:bb:60:20:d8   AVEA
 84:c7:bb:60:1f:08   AVEA
