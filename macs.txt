@@ -13,3 +13,4 @@
 b8:1f:3f:d1:e5:d8   AVEA
 84:c7:bb:60:20:d8   AVEA
 84:c7:bb:60:1f:08   AVEA
+cc:68:c7:92:49:3c   AVEA
